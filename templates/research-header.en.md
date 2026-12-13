@@ -5,7 +5,7 @@ Korean version: [research-header.md](research-header.md) · By **Bots on Duty** 
 This document provides templates to copy and prepend to prompts when delegating web search, review, or consultation to an AI.
 Fill in the placeholders wrapped in curly braces (slots to replace with actual values) before use.
 
-## Short version (start here)
+## Short version (a test before you set it once)
 
 ```text
 Today is December 13, 2026. (← change this to today's date)
@@ -15,7 +15,7 @@ Mark older information as "older data". If you cannot find the date, write "not 
 If you answer from memory without searching, mark it "from memory (not confirmed)".
 ```
 
-Use the long version below when you want stricter results, or when a small AI model must follow the rules exactly.
+For everyday use, [Set it once](always-on.en.md) is recommended. Use the long version below when you want stricter results, or when a small AI model must follow the rules exactly.
 
 ## Placeholder Descriptions
 

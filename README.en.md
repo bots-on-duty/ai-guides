@@ -4,19 +4,22 @@ Korean version: [README.md](README.md)
 
 Common problems when using AI, with fixes you can copy and use right away.
 
-## Quick start
+## Getting started
 
-To stop an AI from giving you **old information as if it were current**, paste this at the start of your question.
+Text that helps keep an AI from giving you **old information as if it were current**.
 
 ```text
-Today is December 13, 2026. (← change this to today's date)
-Look for information from this month.
-For every number, price, or version, add when the information is from (date) and its source.
-Mark older information as "older data". If you cannot find the date, write "not confirmed".
-If you answer from memory without searching, mark it "from memory (not confirmed)".
+When you answer, please follow these rules.
+1. First check today's date. If I do not name a period, look for information from this month. If you do not know today's date, ask me.
+2. For every number, price, or version, add when the information is from (date) and its source.
+3. Mark older information as "older data". If you cannot find the date, write "not confirmed".
+4. If you answer from memory without searching, mark it "from memory (not confirmed)".
 ```
 
-Tired of pasting it every time? See [Set it once](templates/always-on.en.md).
+1. **Try it first (test):** Paste the text once at the start of a question and see how the answer changes.
+2. **If you like it, set it once (recommended):** Add the same text to your AI's "memory" or "custom instructions" so you don't have to paste it every time. It has no fixed date, so you can keep using it.
+
+Where to add it for each service: [Set it once](templates/always-on.en.md).
 
 Why it matters and what we saw when we tried it: [Preventing outdated sources in AI search results](research/search-date-check.en.md).
 

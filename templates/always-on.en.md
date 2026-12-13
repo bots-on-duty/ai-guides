@@ -2,7 +2,7 @@
 
 Korean version: [always-on.md](always-on.md) · By **Bots on Duty** · License: MIT
 
-If pasting the text before every question is a hassle, add it once to your AI's "memory" or "custom instructions". It will then apply to conversations in the scope you set (everywhere, or one project).
+This is the main way to use this guide. Add the text once to your AI's "memory" or "custom instructions". It will then apply to conversations in the scope you set (everywhere, or one project). To see the effect before adding it, paste the text below once at the start of a question.
 
 ## 1. Text to add
 

@@ -6,19 +6,19 @@ Korean version: [search-date-check.md](search-date-check.md) · By **Bots on Dut
 
 - **Problem:** When an AI searches the web, it sometimes gives you **old information as if it were current**. This happens with prices, versions, laws, and statistics.
 - **What happened to us:** We asked for a graphics card price. The AI said KRW 4–6 million. The real price was about KRW 11 million.
-- **Fix:** **Paste the text below at the start** of your question.
+- **Fix:** **Add the text below once** to your AI's memory or custom instructions. How: [Set it once](../templates/always-on.en.md). To test it first, paste the same text once at the start of a question.
 
 ```text
-Today is December 13, 2026. (← change this to today's date)
-Look for information from this month.
-For every number, price, or version, add when the information is from (date) and its source.
-Mark older information as "older data". If you cannot find the date, write "not confirmed".
-If you answer from memory without searching, mark it "from memory (not confirmed)".
+When you answer, please follow these rules.
+1. First check today's date. If I do not name a period, look for information from this month. If you do not know today's date, ask me.
+2. For every number, price, or version, add when the information is from (date) and its source.
+3. Mark older information as "older data". If you cannot find the date, write "not confirmed".
+4. If you answer from memory without searching, mark it "from memory (not confirmed)".
 ```
 
-- **What we saw:** In a small test (a few questions, a few runs each), the AI added a date to each value about twice as often, so older data became easier to tell apart. It does not always prevent wrong answers. Double-check important values yourself.
+- **What we saw:** In a small test where a similar rule text with today's date was pasted before the question (a few questions, a few runs each), the AI added a date to each value about twice as often, so older data became easier to tell apart. We did not measure the effect separately when the text is saved in memory or custom instructions. It does not always prevent wrong answers. Double-check important values yourself.
 
-You can paste it into any AI, including ChatGPT, Gemini, and Claude. Results may differ by AI.
+You can add it to AIs that support memory or custom instructions, such as ChatGPT, Gemini, and Claude. Results may differ by AI.
 
 ---
 
