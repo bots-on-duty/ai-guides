@@ -16,6 +16,8 @@ Mark older information as "older data". If you cannot find the date, write "not 
 If you answer from memory without searching, mark it "from memory (not confirmed)".
 ```
 
+Tired of pasting it every time? See [Set it once](templates/always-on.en.md).
+
 Why it matters and what we saw when we tried it: [Preventing outdated sources in AI search results](research/search-date-check.en.md).
 
 ## Index
@@ -24,6 +26,7 @@ Why it matters and what we saw when we tried it: [Preventing outdated sources in
 |---|---|---|
 | Search & Research | [research/search-date-check.en.md](research/search-date-check.en.md) | The problem of outdated sources mixing into AI search results as current values, and the rules to prevent it |
 | Copy-and-Paste Prompts | [templates/research-header.en.md](templates/research-header.en.md) | Headers to prepend to prompts when delegating search or review |
+| Set it once | [templates/always-on.en.md](templates/always-on.en.md) | Add the rules once to your AI's memory or custom instructions |
 
 ## Folders
 

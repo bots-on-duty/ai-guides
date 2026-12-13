@@ -16,6 +16,8 @@ AI가 **예전 자료를 지금 정보처럼** 알려 주는 걸 막고 싶다�
 검색하지 않고 기억만으로 답한 내용은 '기억(확인 안 됨)'이라고 표시해 주세요.
 ```
 
+매번 붙이기 귀찮다면 [한 번 등록해 두기](templates/always-on.md)를 보세요.
+
 왜 필요한지, 실제로 써 보니 어땠는지는 [검색 결과의 '지난 자료' 섞임 막기](research/search-date-check.md)에 있어요.
 
 ## 목록
@@ -24,6 +26,7 @@ AI가 **예전 자료를 지금 정보처럼** 알려 주는 걸 막고 싶다�
 |---|---|---|
 | 검색·리서치 | [research/search-date-check.md](research/search-date-check.md) | AI 검색 결과에 지난 자료가 지금 값처럼 섞이는 문제와 막는 규칙 |
 | 복사해 쓰는 지시문 | [templates/research-header.md](templates/research-header.md) | 검색·검토를 맡길 때 지시문 맨 앞에 붙이는 머리말 |
+| 한 번 등록해 두기 | [templates/always-on.md](templates/always-on.md) | AI의 기억·맞춤 지시에 한 번 등록해 매번 붙이지 않기 |
 
 ## 폴더
 

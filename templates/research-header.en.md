@@ -44,8 +44,6 @@ Copy the block below and prepend it to your question.
 6. If the value reference date cannot be found, write 'unverified (no reference date)' (Korean: '미확인(기준 시점 없음)'). You must not use a value with no reference date as the value for {Target Period}.
 7. For frequently changing data such as prices, fees, latest versions, policies, and tool options, you must not stop searching even if you find a value similar to model memory. You must run at least one more search for price hikes, shortages, or change news in {Target Period}.
 8. If a value cannot be determined even from {Target Period} sources, such as real-time online store prices, you must not estimate it. You must state the site name and search keywords for the user to check directly.
-
-[Question]
 ```
 
 ## 2. AI-to-AI Review & Consultation Prompt Header
