@@ -2,8 +2,27 @@
 
 Korean version: [search-date-check.md](search-date-check.md) · By **Bots on Duty** · License: MIT
 
-This document is a public guide from Bots on Duty (`bots-on-duty/ai-guides`).
-The target audience is people who use AI agents (AI tools that search and perform tasks on behalf of users) and AI models that must read and follow this guide.
+## 30-second summary
+
+- **Problem:** When an AI searches the web, it sometimes gives you **old information as if it were current**. This happens with prices, versions, laws, and statistics.
+- **What happened to us:** We asked for a graphics card price. The AI said KRW 4–6 million. The real price was about KRW 11 million.
+- **Fix:** **Paste the text below at the start** of your question.
+
+```text
+Today is December 13, 2026. (← change this to today's date)
+Look for information from this month.
+For every number, price, or version, add when the information is from (date) and its source.
+Mark older information as "older data". If you cannot find the date, write "not confirmed".
+If you answer from memory without searching, mark it "from memory (not confirmed)".
+```
+
+- **What we saw:** In a small test (a few questions, a few runs each), the AI added a date to each value about twice as often, so older data became easier to tell apart. It does not always prevent wrong answers. Double-check important values yourself.
+
+You can paste it into any AI, including ChatGPT, Gemini, and Claude. Results may differ by AI.
+
+---
+
+Below are the detailed rules, for readers who want more and for AI models that follow this document directly.
 
 ## 1. Problem
 

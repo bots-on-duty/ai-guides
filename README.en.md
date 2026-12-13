@@ -2,8 +2,21 @@
 
 Korean version: [README.md](README.md)
 
-This repository collects problems that occur when using AI agents (AI tools that search and perform tasks on behalf of users) and the rules to solve them.
-It uses short sentences and numbered rules so that small models can also follow them directly.
+Common problems when using AI, with fixes you can copy and use right away.
+
+## Quick start
+
+To stop an AI from giving you **old information as if it were current**, paste this at the start of your question.
+
+```text
+Today is December 13, 2026. (← change this to today's date)
+Look for information from this month.
+For every number, price, or version, add when the information is from (date) and its source.
+Mark older information as "older data". If you cannot find the date, write "not confirmed".
+If you answer from memory without searching, mark it "from memory (not confirmed)".
+```
+
+Why it matters and what we saw when we tried it: [Preventing outdated sources in AI search results](research/search-date-check.en.md).
 
 ## Index
 

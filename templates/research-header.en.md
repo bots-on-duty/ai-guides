@@ -5,6 +5,18 @@ Korean version: [research-header.md](research-header.md) · By **Bots on Duty** 
 This document provides templates to copy and prepend to prompts when delegating web search, review, or consultation to an AI.
 Fill in the placeholders wrapped in curly braces (slots to replace with actual values) before use.
 
+## Short version (start here)
+
+```text
+Today is December 13, 2026. (← change this to today's date)
+Look for information from this month.
+For every number, price, or version, add when the information is from (date) and its source.
+Mark older information as "older data". If you cannot find the date, write "not confirmed".
+If you answer from memory without searching, mark it "from memory (not confirmed)".
+```
+
+Use the long version below when you want stricter results, or when a small AI model must follow the rules exactly.
+
 ## Placeholder Descriptions
 
 - `{Today YYYY-MM-DD}`: Today's date when asking the question (e.g., `2026-12-13`)
