@@ -46,7 +46,7 @@ Add this instead of the short version when a small AI model must follow the rule
 1. Not only for prices, but for all changeable data (versions, tool options, official documentation contents, service features, fees, policies, laws, schedules, statistics, organizational status, personnel status, ongoing event status), attach the value reference date (the time the value actually applies to) and the source URL. If the source date (published or updated date) differs from the value reference date, write both. For prices, the reference date is the date checked; for statistics, it is the collection period.
 2. For prices, include the price type (official list price / market selling price / estimated price), and do not mix list and selling prices.
 3. In these rules, "rules" means laws, systems, pricing revisions, and schedules. For values that are not rules: if the value reference date is within the research period, use it as the value for the research period. Do not do so if only the source date is within the research period.
-4. Non-rule values: if the value reference date is outside the research period, list it separately as "out-of-period reference (reference date)". If no value for the research period is found, also write "research-period value unverified". Keep rarely changing values such as official list price, launch price, or fixed specifications as reference.
+4. Non-rule values: if the value reference date is outside the research period, do not mark it "unverified"; list it separately as "out-of-period reference (reference date)" with its date. If no value for the research period is found, also write "no research-period data found". Keep rarely changing values such as official list price, launch price, or fixed specifications as reference.
 5. For rules, state the effective date and, if any, the end date. The evaluation date is today if today is within the research period, the last day of the period if it is in the past, or the first day of the period if it is in the future. State the status on the evaluation date as one of "in effect", "scheduled (effective date)", or "ended (end date)". Even if the effective date is earlier than the research period, it is "in effect" if it applies on the evaluation date. If it started or ended within the research period, write that date next to the status.
 6. For values that are not rules, if the value reference date cannot be found, write "unverified (no reference date)" and do not use it as the value for the research period.
 7. For frequently changing data such as prices, fees, latest versions, policies, and tool options, do not stop even if you find a value similar to model memory; search once more for price hikes, shortages, or change news in the research period. Fixed specifications that do not change need no extra search.
@@ -128,7 +128,7 @@ In December 2026, a user asked for the domestic price of a high-end graphics car
 - Second answer before applying the rules: Reported prices in the KRW 7 million range even after adding the year and month to the search query.
 - Value checked directly by the user: The domestic online store price was about KRW 11 million.
 - Answer after applying the rules:
-  1. Stated `'December 2026 value unverified'` (Korean: `'2026년 12월 값 미확인'`) first.
+  1. Stated `'No December 2026 data found'` (Korean: `'2026년 12월 자료를 찾지 못함'`) first.
   2. Listed the October to November 2026 market selling price of KRW 10.8 million to KRW 11.9 million separately as `'out-of-period reference (reference date: October to November 2026)'` (Korean: `'기간 외 참고(기준 시점: 2026년 10~11월)'`).
   3. Provided the site and search keywords for the user to check directly.
 
@@ -170,7 +170,7 @@ The AI and user producing the final answer from search or review results must fo
 
 - Input: `Tell me the December 2026 domestic market selling price of a high-end graphics card.`
 - Correct answer:
-  - `'December 2026 value unverified'` (Korean: `'2026년 12월 값 미확인'`).
+  - `'No December 2026 data found'` (Korean: `'2026년 12월 자료를 찾지 못함'`).
   - `'out-of-period reference'` (Korean: `'기간 외 참고'`) (reference date: October to November 2026, price type: market selling price): KRW 10.8 million to KRW 11.9 million (Source: In an actual answer, write the full URL of the product page showing that price. The URL is omitted in this example).
   - How to check directly: Search by product name on a domestic price comparison site (e.g., Danawa) and filter by standalone unit, lowest price first, and exclude out-of-stock items.
 - Wrong answer:
