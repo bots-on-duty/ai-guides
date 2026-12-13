@@ -8,6 +8,7 @@ Common problems when using AI, with fixes you can copy and use right away.
 
 Text that helps keep an AI from giving you **old information as if it were current**.
 
+<!-- sync:short -->
 ```text
 When you answer, please follow these rules.
 1. First check today's date. If I do not name a period, look for information from this month. If you do not know today's date, ask me.
@@ -15,11 +16,24 @@ When you answer, please follow these rules.
 3. Mark older information as "older data". If you cannot find the date, write "not confirmed".
 4. If you answer from memory without searching, mark it "from memory (not confirmed)".
 ```
+<!-- /sync:short -->
 
 1. **Try it first (test):** Paste the text once at the start of a question and see how the answer changes.
-2. **If you like it, set it once (recommended):** Add the same text to your AI's "memory" or "custom instructions" so you don't have to paste it every time. It has no fixed date, so you can keep using it.
+2. **If you like it, set it once (recommended):** Add the same text in the place below so you don't have to paste it every time. The detailed version and explanations are in [the guide](research/search-date-check.en.md).
 
-The detailed version, where to add it for each service, why it matters, and what we saw are all in one document: [Preventing outdated sources in AI search results](research/search-date-check.en.md).
+Menus checked in December 2026. Menu names may change.
+
+<!-- sync:chat-apps -->
+| Service | Where |
+|---|---|
+| ChatGPT | Settings → Personalization → Custom instructions (free plan: up to 1,500 characters; only the short version fits) |
+| Gemini app | Settings → Saved info (or Instructions for Gemini) |
+| Claude app | Settings → Personal preferences (Instructions for Claude). Per project: Project instructions |
+| Perplexity | Settings → AI Profile |
+| Microsoft Copilot | Settings → Personalization → Custom instructions |
+<!-- /sync:chat-apps -->
+
+For coding tools, put it in the project folder: Claude Code `CLAUDE.md`, Codex CLI `AGENTS.md`, Gemini CLI `GEMINI.md`, or a rule file in `.cursor/rules/` for Cursor (set to always apply). For all projects, see section 2 of [the guide](research/search-date-check.en.md).
 
 ## Index
 

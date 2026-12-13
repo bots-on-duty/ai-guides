@@ -21,6 +21,7 @@ First paste it once at the start of a question and see how the answer changes (a
 
 ### Short version (start here)
 
+<!-- sync:short -->
 ```text
 When you answer, please follow these rules.
 1. First check today's date. If I do not name a period, look for information from this month. If you do not know today's date, ask me.
@@ -28,6 +29,7 @@ When you answer, please follow these rules.
 3. Mark older information as "older data". If you cannot find the date, write "not confirmed".
 4. If you answer from memory without searching, mark it "from memory (not confirmed)".
 ```
+<!-- /sync:short -->
 
 ### Detailed version (stricter)
 
@@ -64,6 +66,7 @@ Menus checked in December 2026. Menu names may change.
 
 ### Chat apps
 
+<!-- sync:chat-apps -->
 | Service | Where |
 |---|---|
 | ChatGPT | Settings → Personalization → Custom instructions (free plan: up to 1,500 characters; only the short version fits) |
@@ -71,6 +74,7 @@ Menus checked in December 2026. Menu names may change.
 | Claude app | Settings → Personal preferences (Instructions for Claude). Per project: Project instructions |
 | Perplexity | Settings → AI Profile |
 | Microsoft Copilot | Settings → Personalization → Custom instructions |
+<!-- /sync:chat-apps -->
 
 ### Coding tools (rule files)
 
